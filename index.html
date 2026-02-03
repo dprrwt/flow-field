@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flow Field | dprrwt</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="description" content="Interactive generative art visualization using flow fields and Perlin noise">
+    <meta name="author" content="dprrwt">
+</head>
+<body>
+    <canvas id="canvas"></canvas>
+    
+    <div id="controls">
+        <button id="reset" title="Reset (R)">↺</button>
+        <button id="save" title="Save Image (S)">💾</button>
+        <button id="pause" title="Pause/Play (Space)">⏸</button>
+        <button id="toggle-ui" title="Toggle UI (H)">👁</button>
+    </div>
+
+    <div id="info">
+        <h1>Flow Field</h1>
+        <p>Move your mouse to influence the field</p>
+        <p class="hint">R: Reset | S: Save | Space: Pause | H: Hide UI</p>
+    </div>
+
+    <script type="module" src="src/main.js"></script>
+</body>
+</html>
