@@ -2,8 +2,6 @@
 
 An interactive generative art visualization using flow fields and Perlin noise. Thousands of particles follow invisible force fields, creating organic, river-like patterns.
 
-![Flow Field Preview](preview.png)
-
 ## Live Demo
 
 [View Live](https://dprrwt.github.io/flow-field)
